@@ -1,6 +1,6 @@
-Welcome to the heritrix-connector wiki!
+# Welcome to the heritrix-connector wiki!
 
-This page is currently under constructions.
+_**This page is currently under constructions.**_
 
 You can find information about the Aspire Heritrix connector on the [https://wiki.searchtechnologies.com/index.php/Heritrix_Connector_(Aspire_2) Aspire Wiki].
 
