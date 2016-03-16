@@ -1,0 +1,7 @@
+Using the Heritrix Connector "as is" requires you to [[Downloading and Installing Aspire|download and install]] Aspire.
+
+Once you've done that, you'll be able to load the Heritrix connector into Aspire.
+
+You can find a tutorial on how to do this on the [https://wiki.searchtechnologies.com Aspire WIKI] [https://wiki.searchtechnologies.com/index.php/Heritrix_Tutorial_(Aspire_2) here].
+
+The full documentation for the Heritrix Connector for Aspire can be found [https://wiki.searchtechnologies.com/index.php/Heritrix_Connector_(Aspire_2) here].
