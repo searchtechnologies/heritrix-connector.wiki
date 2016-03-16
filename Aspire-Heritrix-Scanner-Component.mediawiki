@@ -3,7 +3,7 @@ The code for the Aspire Heritrix Scanner Component can be found [https://github.
 The scanner component is the code that is installed in Aspire and controls the interaction between [https:wiki.searchtechnologies.com Aspire] and [https://webarchive.jira.com/wiki/display/Heritrix/Heritrix Heritrix]. It starts and configures the Heritrix engine and pushes the output of the engine to Aspire. It also controls the recognition of deleted content.
 
 You can find more information on the scanner component [https://wiki.searchtechnologies.com/index.php/Heritrix_Scanner_(Aspire_2) here].
- 
+
 ===Building the Scanner Component===
 In [https:wiki.searchtechnologies.com Aspire] we use [https://maven.apache.org/ Maven] as our build tool, so it's simply a matter of using the Maven command:
 
