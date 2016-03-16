@@ -11,6 +11,6 @@ In [https:wiki.searchtechnologies.com Aspire] we use [https://maven.apache.org/ 
 
 As of version 2.2, all of Aspire is built using Java 7, so you should use this version of Java when building the scanner.
 
-Before you can install the Heritix Scanner in Aspire, you'll need to build the [[Aspire Heritric Scanner App Bundle]] as well. Because these two items are tightly linked, we've provided a Maven pom file that will build both. You can find this in the directory above.
+Before you can install the Heritix Scanner in Aspire, you'll need to build the [[Aspire Heritric Scanner App Bundle]] as well. Because these two items are tightly linked, we've provided a Maven pom file that will build both in one go. You can find this in the directory above.
 
 You can find more information about developing components for Aspire [https://wiki.searchtechnologies.com/index.php/Developing_Components_(Aspire_2) here].
