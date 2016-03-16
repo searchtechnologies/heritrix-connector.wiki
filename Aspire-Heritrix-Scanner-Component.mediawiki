@@ -1,0 +1,16 @@
+The code for the Aspire Heritrix Scanner Component can be found [https://github.com/searchtechnologies/heritrix-connector/tree/master/aspire-heritrix-connector here]. It's got a dependency, on the [[Heritrix Engine]], so you'll need to make sure you've built that first.
+
+The scanner component is the code that is installed in Aspire and controls the interaction between [https:wiki.searchtechnologies.com Aspire] and [https://webarchive.jira.com/wiki/display/Heritrix/Heritrix Heritrix]. It starts and configures the Heritrix engine and pushes the output of the engine to Aspire. It also controls the recognition of deleted content.
+
+You can find more information on the scanner component [https://wiki.searchtechnologies.com/index.php/Heritrix_Scanner_(Aspire_2) here].
+ 
+===Building the Scanner Component===
+In [https:wiki.searchtechnologies.com Aspire] we use [https://maven.apache.org/ Maven] as our build tool, so it's simply a matter of using the Maven command:
+
+  mvn clean install
+
+As of version 2.2, all of Aspire is built using Java 7, so you should use this version of Java when building the scanner.
+
+Before you can install the Heritix Scanner in Aspire, you'll need to build the [[Aspire Heritric Scanner App Bundle]] as well. Because these two items are tightly linked, we've provided a Maven pom file that will build both. You can find this in the directory above.
+
+You can find more information about developing components for Aspire [https://wiki.searchtechnologies.com/index.php/Developing_Components_(Aspire_2) here].
