@@ -1,6 +1,6 @@
 The code for the Aspire Heritrix Scanner App Bundle can be found [https://github.com/searchtechnologies/heritrix-connector/tree/master/app-heritrix-connector here]. It's got a dependency, on the [[Aspire Heritrix Scanner Component]], so you'll need to make sure you've built that first.
 
-The scanner application bundle (app-bundle) is the configuration that allows the [[Aspire Heritrix Scanner Component|scanner component]] to be installed inside [https:wiki.searchtechnologies.com Aspire]. It's the application bundle that you load in to Aspire to load the Heritrix connector. You can find more information on the Heritrix application bundle [https://wiki.searchtechnologies.com/index.php/Heritrix_Application_Bundle_(Aspire_2) here].
+The scanner application bundle (app-bundle) is the configuration that allows the [[Aspire Heritrix Scanner Component|scanner component]] to be installed inside [https://wiki.searchtechnologies.com Aspire]. It's the application bundle that you load in to Aspire to load the Heritrix connector. You can find more information on the Heritrix application bundle [https://wiki.searchtechnologies.com/index.php/Heritrix_Application_Bundle_(Aspire_2) here].
 
 ===Building the Scanner App Bundle===
 In [https:wiki.searchtechnologies.com Aspire] we use [https://maven.apache.org/ Maven] as our build tool, so it's simply a matter of using the Maven command:
