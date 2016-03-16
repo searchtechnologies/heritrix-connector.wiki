@@ -1,6 +1,4 @@
-Using the Heritrix Connector "as is" requires you to [[Downloading and Installing Aspire|download and install]] Aspire.
-
-Once you've done that, you'll be able to load the Heritrix connector into Aspire.
+Once you've [[Building the Heritrix Connector|built]] the Heritrix connector, you're ready to use it. Using the Heritrix Connector "as is" requires you to [[Downloading and Installing Aspire|download and install]] Aspire. Once you've done that, you'll be able to start Aspire and load the Heritrix connector. A couple of clicks and you'll then have a crawl running.
 
 You can find a tutorial on how to do this on the Aspire WIKI [https://wiki.searchtechnologies.com/index.php/Heritrix_Tutorial_(Aspire_2) here].
 
