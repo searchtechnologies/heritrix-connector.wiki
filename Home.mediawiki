@@ -2,7 +2,14 @@
 
 '''''This page is currently under constructions'''''
 
+The '''Heritrix Connector''' is designed to be used in conjunction with the [https://wiki.searchtechnologies.com/ Aspire Content processing system].
 
-You can find information about the Aspire Heritrix connector on the [https://wiki.searchtechnologies.com/index.php/Heritrix_Connector_(Aspire_2) Aspire Wiki].
+It's a web crawler (obviously!) based on the [https://webarchive.jira.com/wiki/display/Heritrix Heritrix] engine. It accepts a number of url seeds (and all the other usual Heritrix parameters), starts the Heritrix engine and passes a job to Heritrix that performs all the hard work.
 
-You can find information about Aspire and register for free to use Aspire Community edition [http://aspire.searchtechnologies.com/app/#/home here]
+Urls found by Heritrix are passed to the Aspire content processing system as ''adds''. The connector handles deletes using settings allowing a number of iterations or days since a url was seen to pass before the url is send to Aspire as a ''delete''.
+
+In order to use this connector "as is", you'll need to download and install the Aspire Content Processing system.
+
+[[Downloading and Installing Aspire]]
+
+[[Building the Heritrix Connector]]
