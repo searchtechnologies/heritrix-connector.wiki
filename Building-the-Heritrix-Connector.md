@@ -3,4 +3,4 @@ There are three parts to the Heritrix Connector
 * [[Aspire Heritrix Scanner Component]]
 * [[Aspire Heritric Scanner App Bundle]]
 
-You'll need to build all three (in the above order) to allow you install and use the connector inside [wiki.searchtechnologies.com Aspire]
+You'll need to build all three (in the above order) to allow you install and use the connector inside [https://wiki.searchtechnologies.com Aspire]
