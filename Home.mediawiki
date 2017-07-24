@@ -1,6 +1,6 @@
 ==Welcome to the heritrix-connector wiki!==
 
-The '''Heritrix Connector''' is designed to be used in conjunction with the [https://wiki.searchtechnologies.com/ Aspire Content processing system].
+The '''Heritrix Connector''' is designed to be used in conjunction with the [https://search-tech.atlassian.net/wiki Aspire Content processing system].
 
 It's a web crawler (obviously!) based on the [https://webarchive.jira.com/wiki/display/Heritrix Heritrix] engine. It accepts a number of url seeds (and all the other usual Heritrix parameters), starts the Heritrix engine and passes a job to Heritrix that performs all the hard work.
 
