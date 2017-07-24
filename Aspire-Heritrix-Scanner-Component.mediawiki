@@ -5,7 +5,7 @@ The scanner component is the code that is installed in Aspire and controls the i
 You can find more information on the scanner component [https://wiki.searchtechnologies.com/index.php/Heritrix_Scanner_(Aspire_2) here].
 
 ===Building the Scanner Component===
-In [https:wiki.searchtechnologies.com Aspire] we use [https://maven.apache.org/ Maven] as our build tool, so it's simply a matter of using the Maven command:
+In [https://search-tech.atlassian.net/wiki/ Aspire] we use [https://maven.apache.org/ Maven] as our build tool, so it's simply a matter of using the Maven command:
 
   mvn clean install
 
